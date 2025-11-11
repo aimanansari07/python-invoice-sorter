@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Output Folders (We don't need to track the sorted files)
+processed_invoices/
+
+# Virtual Environment (Good practice if you ever add one)
+venv/
+.venv/
+*.env
